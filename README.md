@@ -6,9 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://YOUR-SITE"><img src="https://img.shields.io/badge/Website-222222?logo=googlechrome&logoColor=white" alt="Website"></a>
-  <a href="mailto:YOU@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/tomverelst"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
@@ -19,7 +17,9 @@ I'm a seasoned developer with many years of experience using **Java** and **Spri
 While I still know my way around the JVM,
 I decided to swap my endless annotations for lifetimes and have been happily writing **Rust** ever since.
 
-Currently building [Kannika Armory](https://docs.kannika.io), a Kubernetes-native backup and restore solution for Kafka, written in Rust
+Currently building [Kannika Armory](https://docs.kannika.io), 
+a Kubernetes-native backup and restore solution for Kafka, 
+written in Rust.
 
 ### 🏠 Homelab
 
